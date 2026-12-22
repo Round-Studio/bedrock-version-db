@@ -47,6 +47,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "没有检测到数据变更"
           else
-            git commit -m "chore: 自动同步 Bedrock 数据 - $(date -u '+%Y-%m-%d')"
+            git commit -m "chore: 自动同步 Bedrock 数据 - $(date -u '+%Y-%m-%d')" \
+                       -m "Co-authored-by: Dime12022 <liy_0924@qq.com>"
             git push
           fi
